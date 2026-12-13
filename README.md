@@ -6,9 +6,9 @@ Bu repoda [Codewars](https://www.codewars.com/) platformasidagi dasturlash masal
 
 ## 🔥 Kunlik challenge
 
-> 📅 **12-dekabr, 2026 → 21-fevral, 2027** · har kuni **3 ta kata**: tushunish → o'zim yechish → Codewars'ga yuborish → shu repoga push.
+> 📅 **14-dekabr, 2026 → 23-fevral, 2027** · har kuni **3 ta kata**: tushunish → o'zim yechish → Codewars'ga yuborish → shu repoga push.
 >
-> Kunlik belgilash va statistika — [LifeOS](https://anbar.uz)'da. Challenge 12-dekabrdan qayta boshlandi (avval kuniga 10 ta kata edi — ish bilan birga real emas).
+> Kunlik belgilash va statistika — [LifeOS](https://anbar.uz)'da. Challenge 14-dekabrdan qayta boshlandi (avval kuniga 10 ta kata edi — ish bilan birga real emas).
 
 ## 📁 Papkalar tuzilishi
 
